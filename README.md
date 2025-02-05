@@ -1,4 +1,4 @@
-# happiness
+# JimsGarage
 
 Hey! Welcome to happiness
 
