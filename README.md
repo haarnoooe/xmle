@@ -1,4 +1,4 @@
-# google_buzz
+# NBTViewer
 
 Hey! Welcome to happiness
 
